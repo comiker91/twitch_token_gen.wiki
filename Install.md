@@ -1,9 +1,9 @@
 # Install instructions:
 
 
-## Windows:
+## Windows
 
-### Recomend use:
+### Recomend use
 
 If you are on Windows you can download the finished exe.
 You can find it the latest at [Releases](https://github.com/comiker91/twitch_token_gen/releases/latest).
@@ -16,7 +16,7 @@ Save this file as config.ini
 
 Now you can use the token_gen.exe
 
-### Alternative use:
+### Alternative use
 
 Download the source code from the last [Releases](https://github.com/comiker91/twitch_token_gen/releases/latest)
 
