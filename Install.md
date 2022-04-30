@@ -14,6 +14,8 @@ Be sure your app URL in the Twitch Console is http://localhost:17563
 
 Save this file as config.ini
 
+Now you can use the token_gen.exe
+
 ### Alternative use:
 
 Download the source code from the last [Releases](https://github.com/comiker91/twitch_token_gen/releases/latest)
